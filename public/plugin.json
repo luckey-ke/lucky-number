@@ -1,0 +1,14 @@
+{
+  "main": "index.html",
+  "logo": "logo.svg",
+  "preload": "preload.js",
+  "features": [
+    {
+      "code": "lucky_number",
+      "explain": "计算今日幸运数字",
+      "cmds": [
+        "幸运数字"
+      ]
+    }
+  ]
+}
